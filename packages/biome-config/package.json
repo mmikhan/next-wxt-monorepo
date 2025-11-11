@@ -1,9 +1,9 @@
 {
   "name": "@workspace/biome-config",
+  "type": "module",
   "version": "0.1.0",
   "private": true,
   "packageManager": "bun@1.3.2",
-  "type": "module",
   "exports": {
     "./base": "./base.jsonc"
   },
