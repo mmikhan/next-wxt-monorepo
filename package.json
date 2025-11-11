@@ -17,7 +17,8 @@
   "devDependencies": {
     "@biomejs/biome": "catalog:",
     "@types/bun": "catalog:",
-    "@workspace/biome-config": "workspace:*"
+    "@workspace/biome-config": "workspace:*",
+    "@workspace/typescript-config": "workspace:*"
   },
   "peerDependencies": {
     "typescript": "catalog:"

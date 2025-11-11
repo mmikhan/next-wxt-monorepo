@@ -1,0 +1,13 @@
+{
+  "name": "@workspace/typescript-config",
+  "type": "module",
+  "version": "0.1.0",
+  "private": true,
+  "packageManager": "bun@1.3.2",
+  "publishConfig": {
+    "access": "public"
+  },
+  "peerDependencies": {
+    "typescript": "catalog:"
+  }
+}
