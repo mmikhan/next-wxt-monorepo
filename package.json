@@ -15,7 +15,9 @@
       "tailwindcss": "latest",
       "@tailwindcss/vite": "latest",
       "@tailwindcss/postcss": "latest",
-      "postcss": "latest"
+      "postcss": "latest",
+      "next-themes": "latest",
+      "lucide-react": "latest"
     }
   },
   "devDependencies": {

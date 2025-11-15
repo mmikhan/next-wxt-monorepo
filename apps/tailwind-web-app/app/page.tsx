@@ -1,5 +1,6 @@
 import Image from "next/image";
 import { Button } from '@workspace/ui/components/button';
+import { ModeToggle } from '@/components/mode-toggle';
 
 export default function Home() {
   return (
@@ -61,6 +62,7 @@ export default function Home() {
           </a>
 
           <Button>Button from UI Package</Button>
+          <ModeToggle />
         </div>
       </main>
     </div>
