@@ -1,5 +1,4 @@
 {
-  "extends": ["@workspace/biome-config/base"],
   "$schema": "https://biomejs.dev/schemas/2.3.4/schema.json",
   "css": {
     "parser": {
