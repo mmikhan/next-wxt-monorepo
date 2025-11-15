@@ -1,4 +1,5 @@
 import Image from "next/image";
+import { Button } from '@workspace/ui/components/button';
 
 export default function Home() {
   return (
@@ -58,6 +59,8 @@ export default function Home() {
           >
             Documentation
           </a>
+
+          <Button>Button from UI Package</Button>
         </div>
       </main>
     </div>
