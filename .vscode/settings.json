@@ -10,5 +10,6 @@
   "editor.formatOnSave": true,
   "typescript.tsdk": "node_modules/typescript/lib",
   "window.autoDetectColorScheme": true,
-  "editor.minimap.enabled": false
+  "editor.minimap.enabled": false,
+  "terminal.integrated.suggest.enabled": true
 }
