@@ -30,6 +30,7 @@
         "@types/react-dom": "^19",
         "@workspace/biome-config": "workspace:*",
         "@workspace/tailwind-config": "workspace:*",
+        "@workspace/typescript-config": "workspace:*",
         "babel-plugin-react-compiler": "1.0.0",
         "tailwindcss": "catalog:",
         "typescript": "catalog:",
