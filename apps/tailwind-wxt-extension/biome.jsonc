@@ -1,0 +1,5 @@
+{
+  "$schema": "https://biomejs.dev/schemas/2.3.4/schema.json",
+  "extends": ["@workspace/biome-config/base", "@workspace/tailwind-config/biome"],
+  "files": { "includes": ["**", "!!**/.output", "!!**/.wxt"] }
+}
