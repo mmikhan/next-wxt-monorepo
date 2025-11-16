@@ -2,6 +2,8 @@ import { useState } from 'react';
 import reactLogo from '@/assets/react.svg';
 import wxtLogo from '/wxt.svg';
 import './App.css';
+import '@workspace/ui/globals.css';
+import { Button } from '@workspace/ui/components/button';
 
 function App() {
   const [count, setCount] = useState(0);
@@ -22,6 +24,7 @@ function App() {
         <p>
           Edit <code>src/App.tsx</code> and save to test HMR
         </p>
+        <Button>Button from UI Package</Button>
       </div>
       <p className="read-the-docs">Click on the WXT and React logos to learn more</p>
     </>

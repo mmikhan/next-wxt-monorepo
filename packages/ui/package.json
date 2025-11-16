@@ -29,7 +29,9 @@
     "@tailwindcss/postcss": "catalog:",
     "tailwindcss": "catalog:",
     "postcss": "catalog:",
-    "typescript": "catalog:"
+    "typescript": "catalog:",
+    "react": "catalog:",
+    "react-dom": "catalog:"
   },
   "exports": {
     "./globals.css": "./src/styles/globals.css",
